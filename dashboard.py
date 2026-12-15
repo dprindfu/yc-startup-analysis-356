@@ -45,8 +45,10 @@ col3.metric("Failure rate", f"{(selected['outcome'] == 'Failed').mean():.1%}")
 # Exit Versus Survival by Industry - Chart 1
 long = rates.melt(id_vars="industry", value_vars=["Exit", "survival_rate"],
                   var_name="metric", value_name="rate")
+long["metric"] = long["metric"].replace({"survival_rate": "Survival rate", "Exit": "Exit rate"})
 fig1 = px.bar(long, x="industry", y="rate", color="metric", barmode="group",
               title="Exit rate vs. survival rate by industry")
+fig1.update_yaxes(tickformat=".0%")
 st.plotly_chart(fig1, use_container_width=True)
 st.caption(f"Industries with fewer than {MIN_GROUP_SIZE} companies are hidden.")
 
