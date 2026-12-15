@@ -15,4 +15,4 @@ streamlit run dashboard.py
 [yc-oss API](https://yc-oss.github.io/api/companies/all.json): a free, open-source copy of Y Combinator's public company directory, updated daily. No API key is needed.
 
 ## AI use statement
-I used Claude to help guide how I could organize the workflow / file architecture of this project- specifically with setting up my .gitignore and requirements files. I also used AI for help resolving occasional syntax errors and bugs I encountered in my code. 
+I used Claude to help guide how I could organized the workflow / file architecture of this project- specifically with setting up my .gitignore and requirements files. I also used AI for help resolving occasional syntax errors and bugs I encountered in my code as well as ensuring proper readability of code & docstrings. 
