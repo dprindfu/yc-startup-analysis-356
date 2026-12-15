@@ -1,0 +1,8 @@
+industry,Active,Exit,Failed,n_companies,survival_rate
+Real Estate and Construction,0.333,0.378,0.289,45,0.711
+Education,0.452,0.357,0.19,42,0.81
+B2B,0.362,0.348,0.29,610,0.71
+Fintech,0.423,0.341,0.236,123,0.764
+Consumer,0.276,0.278,0.446,381,0.554
+Healthcare,0.531,0.194,0.276,196,0.724
+Industrials,0.495,0.189,0.316,95,0.684

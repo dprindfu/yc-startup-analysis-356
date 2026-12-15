@@ -6,3 +6,5 @@ matplotlib
 json
 os
 time
+streamlit
+plotly
